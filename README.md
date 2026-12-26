@@ -2,9 +2,9 @@
 
 <h1 align="center">🌐 Bienvenue sur mon Portfolio GitHub Pages</h1>
 
-<p align="center">
+<!--<p align="center">
   <img src="/Ahmed (3).JPG" alt="Ahmed Dosso" width="150" style="border-radius:50%">
-</p>
+</p>-->
 
 <p align="center">
   👋 Hello, je suis <strong>Ahmed Dosso</strong>, développeur web en devenir qui répondra à l'integralité de vos attentes </p>
@@ -32,12 +32,41 @@
 
 ## 🛠️ Stack principale
 
-### Front-end  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+        <h3>Socle Principal</h3>
+        <table>
+          <tr>
+            <th>Category</th>
+            <th>Main technologies</th>
+          </tr>
+          <tr>
+            <td>
+              <strong>Programming languages</strong>
+            <td>
+              <td>
+                <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" /> 
+                <img alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" /> 
+                <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+              </td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Langages de balisage & style</strong>
+            <td>
+              <td>
+                <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" /> 
+                <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" /> 
+                <img alt="SASS" src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" />
+              </td>
+          </tr>
+        </table>
+    </td>
+  </tr>
+</table>
+
+
 
 ### Bibliothèques 
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
